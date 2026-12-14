@@ -2,7 +2,7 @@ Stack = []
 max_size = 5
 
 while True:
-    choice = int(input("\nEnter your choice\n1. Push\n2. Pop\n3. Display\n4. Exit\n"))
+    choice = int(input("Enter your choice\n1. Push\n2. Pop\n3. Display\n4. Exit\n"))
 
     # Push
     if choice == 1:
