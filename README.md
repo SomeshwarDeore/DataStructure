@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/SomeshwarDeore/DataStructure/tree/master/0217-contains-duplicate) |
+| [1920-build-array-from-permutation](https://github.com/SomeshwarDeore/DataStructure/tree/master/1920-build-array-from-permutation) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/SomeshwarDeore/DataStructure/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Hash Table
 |  |
@@ -21,5 +22,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [1920-build-array-from-permutation](https://github.com/SomeshwarDeore/DataStructure/tree/master/1920-build-array-from-permutation) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/SomeshwarDeore/DataStructure/tree/master/2011-final-value-of-variable-after-performing-operations) |
 <!---LeetCode Topics End-->
